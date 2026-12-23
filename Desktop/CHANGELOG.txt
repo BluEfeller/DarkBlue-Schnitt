@@ -1,5 +1,9 @@
 DarkBluE Schnitt – Änderungsverlauf
 
+Version 0.8.1
+
+Neues Windows-Programmsymbol mit D, Play und Schnitt für EXE und Titelleiste in zehn Größen von 16 bis 256 Pixeln.
+
 Version 0.8.0
 
 Ab dieser Version steht DarkBluE Schnitt unter GPL-3.0-only. Ein Hinweis informiert über den Einsatz von KI bei der Entwicklung. Die Plugin-Schnittstelle v1 unterstützt lokale JSON-Effektvorlagen für Videos und Bilder mit integrierten Filtern und Farbwerten. Externer Code wird nicht ausgeführt. Ein Beispiel und eine Anleitung sind enthalten.

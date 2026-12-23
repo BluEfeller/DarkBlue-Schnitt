@@ -8,7 +8,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>DarkBlue</AssemblyName>
-    <Version>0.8.0</Version>
+    <ApplicationIcon>DarkBlue.ico</ApplicationIcon>
+    <Version>0.8.1</Version>
     <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
     <Copyright>Copyright © 2026 DarkBluE Schnitt contributors</Copyright>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
@@ -17,4 +18,5 @@
 <ItemGroup><Content Include="../Demo/*" Link="Demo/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="CHANGELOG.txt" LogicalName="DarkBlue.History" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="../LICENSE" LogicalName="DarkBlue.GPL" /></ItemGroup>
+  <ItemGroup><Resource Include="DarkBlue.ico" /></ItemGroup>
 </Project>

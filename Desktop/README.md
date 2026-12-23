@@ -5,27 +5,27 @@
 
 DarkBluE Schnitt ist ein Videoeditor für Windows x64. Er unterstützt mehrere Bild- und Tonspuren, Keyframes für Position und Größe, Effektvorlagen und MP4-Export über CPU oder unterstützte Grafikkarten.
 
-**Vorabversion 0.8.0** · [Windows und Quellcode herunterladen](https://github.com/BluEfeller/DarkBlue-Schnitt/releases/tag/v0.8.0) · [Änderungsverlauf](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.0/Desktop/CHANGELOG.txt) · [Selbst bauen](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.0/Desktop/BAUEN.md)
+**Vorabversion 0.8.1** · [Windows und Quellcode herunterladen](https://github.com/BluEfeller/DarkBlue-Schnitt/releases/tag/v0.8.1) · [Änderungsverlauf](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.1/Desktop/CHANGELOG.txt) · [Selbst bauen](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.1/Desktop/BAUEN.md)
 
 ## Offizielles Projekt und Beiträge
 
 [BluEfeller](https://github.com/BluEfeller) betreut das [Originalprojekt](https://github.com/BluEfeller/DarkBlue-Schnitt) und entscheidet über offizielle Releases. Eigene Versionen sind willkommen. Bitte kennzeichne sie als inoffiziell, damit sich die Herkunft erkennen lässt.
 
-Für einen ersten Beitrag kannst du eine [Effektvorlage erstellen](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.0/Plugins/README.md), einen Fehler melden oder per Fork und Pull Request mitentwickeln. Die [Hinweise für Mitwirkende](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.0/CONTRIBUTING.md) erklären den Ablauf.
+Für einen ersten Beitrag kannst du eine [Effektvorlage erstellen](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.1/Plugins/README.md), einen Fehler melden oder per Fork und Pull Request mitentwickeln. Die [Hinweise für Mitwirkende](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.1/CONTRIBUTING.md) erklären den Ablauf.
 
 ## Effekt-Plugins ausprobieren
 
-Lade [Abendlicht.json](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.0/Plugins/Abendlicht.json) herunter oder entpacke die Datei aus dem Quellcode-ZIP. Wähle einen Videoclip oder ein Bild aus und klicke im Eigenschaftenfenster unter **Effekt-Plugins · JSON** auf **Plugin laden**. Unter **Farbe** kannst du den Look anpassen und über **Speichern als …** eine eigene Vorlage erstellen.
+Lade [Abendlicht.json](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.1/Plugins/Abendlicht.json) herunter oder entpacke die Datei aus dem Quellcode-ZIP. Wähle einen Videoclip oder ein Bild aus und klicke im Eigenschaftenfenster unter **Effekt-Plugins · JSON** auf **Plugin laden**. Unter **Farbe** kannst du den Look anpassen und über **Speichern als …** eine eigene Vorlage erstellen.
 
 Die Schnittstelle v1 kombiniert vorhandene Filter und Farbwerte. Sie lädt keine ausführbaren Erweiterungen. Die Werte werden mit dem Projekt gespeichert.
 
 ## Lizenz
 
-Copyright © 2026 DarkBluE Schnitt contributors. Ab 0.8.0 steht das Gesamtprojekt unter der [GNU General Public License, Version 3](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.0/LICENSE) (SPDX `GPL-3.0-only`). Du darfst das Programm verwenden, verändern und unter den Bedingungen der GPLv3 weitergeben. Bei Weitergabe von Binärdateien muss auch der zugehörige Quellcode gemäß der Lizenz verfügbar gemacht werden. Es besteht keine Gewährleistung im gesetzlich zulässigen Umfang.
+Copyright © 2026 DarkBluE Schnitt contributors. Ab 0.8.0 steht das Gesamtprojekt unter der [GNU General Public License, Version 3](https://github.com/BluEfeller/DarkBlue-Schnitt/blob/v0.8.1/LICENSE) (SPDX `GPL-3.0-only`). Du darfst das Programm verwenden, verändern und unter den Bedingungen der GPLv3 weitergeben. Bei Weitergabe von Binärdateien muss auch der zugehörige Quellcode gemäß der Lizenz verfügbar gemacht werden. Es besteht keine Gewährleistung im gesetzlich zulässigen Umfang.
 
 Die früher unter MIT veröffentlichten Fassungen behalten ihre Lizenz. Der ursprüngliche Lizenztext steht am Ende dieser Datei. Die mitgelieferte .NET-Laufzeit hat eigene Lizenzhinweise. FFmpeg wird separat eingerichtet. Die Lizenz des Editors bestimmt nicht die Lizenz deiner geschnittenen Videos.
 
-## Schnelltest für 0.8.0
+## Schnelltest für 0.8.1
 
 1. Die MP4-Demo **Licht.mp4** öffnen und einen Videoclip in der Timeline auswählen. Die Demo enthält die drei Tonspuren **Puls**, **Bass** und **Signal**.
 2. Bei pausierter Wiedergabe den Clip in der Vorschau verschieben oder an einer Ecke skalieren. Die Skalierung erhält das Seitenverhältnis. Kanten und Mittelpunkte rasten am Bildrahmen und an sichtbaren Grenzen anderer Clips ein. **Alt** unterdrückt das Einrasten.

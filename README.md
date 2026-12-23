@@ -5,7 +5,7 @@
 
 DarkBluE Schnitt ist ein Videoeditor für Windows x64. Er unterstützt mehrere Bild- und Tonspuren, Keyframes für Position und Größe, Effektvorlagen und MP4-Export über CPU oder unterstützte Grafikkarten.
 
-**Vorabversion 0.8.0** · [Windows und Quellcode herunterladen](https://github.com/BluEfeller/DarkBlue-Schnitt/releases/tag/v0.8.0) · [Änderungsverlauf](Desktop/CHANGELOG.txt) · [Selbst bauen](Desktop/BAUEN.md)
+**Entwicklungsstand 0.8.1** · [Windows und Quellcode herunterladen](https://github.com/BluEfeller/DarkBlue-Schnitt/releases/latest) · [Änderungsverlauf](Desktop/CHANGELOG.txt) · [Selbst bauen](Desktop/BAUEN.md)
 
 ## Offizielles Projekt und Beiträge
 
@@ -25,7 +25,7 @@ Copyright © 2026 DarkBluE Schnitt contributors. Ab 0.8.0 steht das Gesamtprojek
 
 Die früher unter MIT veröffentlichten Fassungen behalten ihre Lizenz. Der ursprüngliche Lizenztext steht am Ende dieser Datei. Die mitgelieferte .NET-Laufzeit hat eigene Lizenzhinweise. FFmpeg wird separat eingerichtet. Die Lizenz des Editors bestimmt nicht die Lizenz deiner geschnittenen Videos.
 
-## Schnelltest für 0.8.0
+## Schnelltest für 0.8.1
 
 1. Die MP4-Demo **Licht.mp4** öffnen und einen Videoclip in der Timeline auswählen. Die Demo enthält die drei Tonspuren **Puls**, **Bass** und **Signal**.
 2. Bei pausierter Wiedergabe den Clip in der Vorschau verschieben oder an einer Ecke skalieren. Die Skalierung erhält das Seitenverhältnis. Kanten und Mittelpunkte rasten am Bildrahmen und an sichtbaren Grenzen anderer Clips ein. **Alt** unterdrückt das Einrasten.

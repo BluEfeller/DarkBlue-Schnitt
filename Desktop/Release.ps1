@@ -26,7 +26,7 @@ try {
         New-Item -ItemType Directory -Path $directory | Out-Null
     }
 
-    foreach ($pattern in @('*.cs', '*.xaml', '*.cpp', '*.h', $projectName, 'Build.cmd', 'CHANGELOG.txt')) {
+    foreach ($pattern in @('*.cs', '*.xaml', '*.cpp', '*.h', $projectName, 'Build.cmd', 'CHANGELOG.txt', 'DarkBlue.ico')) {
         foreach ($file in Get-ChildItem -LiteralPath $desktop -File -Filter $pattern) {
             Copy-Item -LiteralPath $file.FullName -Destination $buildDesktop
         }
