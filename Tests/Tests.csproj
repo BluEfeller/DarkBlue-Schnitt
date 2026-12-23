@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
-  <ItemGroup><Compile Include="../Desktop/DemoProject.cs;../Desktop/Features.cs;../Desktop/Engine.cs;../Desktop/ReleaseFeed.cs;../Desktop/InstallFiles.cs;../Desktop/Alignment.cs;../Desktop/Streams.cs;../Desktop/Edits.cs;../Desktop/Buffer.cs;../Desktop/Motion.cs;../Desktop/Export.cs;../Desktop/Preview.cs"/></ItemGroup>
+  <ItemGroup><Compile Include="../Desktop/DemoProject.cs;../Desktop/Features.cs;../Desktop/Engine.cs;../Desktop/EffectPlugin.cs;../Desktop/ReleaseFeed.cs;../Desktop/InstallFiles.cs;../Desktop/Alignment.cs;../Desktop/Streams.cs;../Desktop/Edits.cs;../Desktop/Buffer.cs;../Desktop/Motion.cs;../Desktop/Export.cs;../Desktop/Preview.cs"/></ItemGroup>
 </Project>

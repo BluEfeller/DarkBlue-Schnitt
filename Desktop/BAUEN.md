@@ -20,7 +20,7 @@ Die Version stammt aus `DarkBlue.csproj`. Das Skript baut mit `Build.cmd` in ein
 
 - Editor.xaml und Editor.xaml.cs enthalten die Oberfläche und die Schnittbefehle. Inspector.cs erzeugt die Eigenschaften. Timeline.cs zeichnet die sichtbaren Bereiche und verarbeitet Zeigergesten.
 - Engine.cs verwaltet Projekt, Metadaten und Audiowerte. Preview.cs liest BGRA-Bilder über FFmpeg. Native.cpp berechnet die Vorschau und die Wellenform. Playback.cs synchronisiert Vorschau, Titel und Windows-Ton. Export.cs erzeugt den FFmpeg-Filtergraph. Startup.cs startet WPF und richtet bei Bedarf die Werkzeuge ein.
-- Für den Windows-Build in diesem Paket wurde die C++-DLL mit Zig 0.13 im Modus x86_64-windows-gnu übersetzt. Build.cmd verwendet lokal MSVC und dieselben C-Exporte.
+- Die Windows-Veröffentlichung verwendet MSVC für die C++-DLL. LICENSE im Projektstamm wird als Ressource eingebettet und muss beim Build vorhanden sein.
 - Tests im Nachbarordner verwenden die echte Medien-Engine ohne WPF. Zum Testen unter Windows die Ordner Desktop und Tests beibehalten, Desktop über Build.cmd bauen, ffprobe und FFmpeg in PATH aufnehmen und im Ordner Tests die folgenden Befehle in cmd ausführen.
 
 ```bat

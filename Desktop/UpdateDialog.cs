@@ -15,6 +15,16 @@ public partial class Editor {
         var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);dock.Children.Add(top);
         TextBlock Label(string s,double size=14)=>new(){Text=s,FontSize=size,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,3,0,6)};
         top.Children.Add(Label("DarkBluE Schnitt   ·   v"+ReleaseFeed.Installed,21));
+        var license=new Button{Content="© 2026 DarkBluE Schnitt contributors · GPLv3 · Ohne Gewähr · Lizenz lesen",
+            HorizontalAlignment=HorizontalAlignment.Left,Padding=new Thickness(5,3,5,3),Foreground=Brushes.Black};
+        license.Click+=(_,_)=>{
+            using var stream=new StreamReader(typeof(Editor).Assembly.GetManifestResourceStream("DarkBlue.GPL")!);
+            new Window{Owner=dialog,Title="GPL-3.0-only · Weitergabe und Änderung",Width=660,Height=Math.Min(620,SystemParameters.WorkArea.Height),
+                WindowStartupLocation=WindowStartupLocation.CenterOwner,
+                Content=new TextBox{IsReadOnly=true,Text=stream.ReadToEnd(),TextWrapping=TextWrapping.Wrap,Padding=new Thickness(16),
+                    VerticalScrollBarVisibility=ScrollBarVisibility.Auto}}.ShowDialog();
+        };
+        top.Children.Add(license);
         var automatic=new CheckBox{Content="Beim Start und alle sechs Stunden nach Updates suchen",Foreground=Brushes.AliceBlue,
             IsChecked=updateTimer.IsEnabled,Margin=new Thickness(0,7,0,4)};
         top.Children.Add(automatic);

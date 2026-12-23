@@ -35,6 +35,7 @@ try {
         Copy-Item -LiteralPath (Join-Path (Join-Path $repo 'Demo') $name) -Destination $buildDemo
     }
 
+    Copy-Item -LiteralPath (Join-Path $repo 'LICENSE') -Destination $workspace
     Push-Location -LiteralPath $buildDesktop
     try {
         & cmd.exe /d /c Build.cmd
@@ -66,6 +67,9 @@ try {
     Copy-Item -LiteralPath (Join-Path $desktop 'README.md') -Destination $package
     Copy-Item -LiteralPath (Join-Path $repo 'LICENSE') -Destination $package
 
+    $dotnetRoot = Split-Path -Parent (Get-Command dotnet.exe).Source
+    Copy-Item -LiteralPath (Join-Path $dotnetRoot 'LICENSE.txt') -Destination (Join-Path $package 'DOTNET-LICENSE.txt')
+    Copy-Item -LiteralPath (Join-Path $dotnetRoot 'ThirdPartyNotices.txt') -Destination $package
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     $archive = Join-Path $workspace $zipName
     [System.IO.Compression.ZipFile]::CreateFromDirectory(

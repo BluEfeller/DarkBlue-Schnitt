@@ -1,6 +1,7 @@
 using DarkBlue;
 using System.Globalization;
 CultureInfo.CurrentCulture=new CultureInfo("de-DE");
+PluginTests.Run();Console.WriteLine("Plugin API v1 OK");
 if(args is ["--update-test",var archive]){UpdateTests.Run(archive);return;}
 var root=Directory.CreateTempSubdirectory();
 try{

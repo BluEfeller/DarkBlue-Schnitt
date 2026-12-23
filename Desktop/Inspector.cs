@@ -73,7 +73,7 @@ public partial class Editor {
             Header("Effekt");
             var effects=effectsBox=new ComboBox{ItemsSource=DarkBlue.Clip.Filters.Keys.ToArray(),SelectedItem=c.Effect};
             effects.SelectionChanged+=(_,_)=>{if(effects.SelectedItem is string filter){Checkpoint();c.Effect=filter;Request();}};
-            Put(effects);
+            Put(effects);Header("Effekt-Plugins · JSON");PluginControls(c);
         }
         Header("Cliptempo relativ zur Spur");
         SpeedMenu(c.Speed/project.Tracks[c.Track].Speed,v=>c.Retime(Math.Clamp(v*project.Tracks[c.Track].Speed,.0625,16)),"Ändert die Geschwindigkeit dieses Clips zusätzlich zum Spurtempo. Der Clip wird entsprechend kürzer oder länger.");
