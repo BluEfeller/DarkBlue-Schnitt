@@ -1,0 +1,17 @@
+DarkBluE Schnitt – Änderungsverlauf
+
+Version 0.7.1
+
+Ein Klick auf die Versionsnummer öffnet den Änderungsverlauf. Updates lassen sich manuell oder automatisch suchen. Download und Installation beginnen erst nach einem ausdrücklichen Klick auf „Jetzt aktualisieren“. Falls vorhanden, wird der Text des GitHub-Releases angezeigt.
+
+Version 0.7.0
+
+Die Versionsanzeige unten rechts ermöglicht eine manuelle Updateprüfung. Automatisch wird beim Start und alle sechs Stunden nach neueren stabilen Releases gesucht. FFmpeg im Ordner tools bleibt beim Update erhalten.
+
+Version 0.6.0
+
+Position und Größe lassen sich gemeinsam animieren. Ein- und Ausgangsanimationen mit Dauer und Mini-Vorschau ergänzt. Der Formatdialog bietet Ausgabeprofile, freie gerade Abmessungen sowie Einpassen, Füllen und anamorphes Anzeigeformat. Aus mehreren eingebetteten Tonspuren können gezielt Spuren getrennt und verbleibende Spuren ausgewählt oder gemischt werden.
+
+Version 0.5.0
+
+Clips lassen sich in der pausierten Vorschau verschieben und proportional skalieren. Hilfslinien erleichtern das Ausrichten, Alt unterdrückt das Einrasten. Die Position kann animiert oder fixiert werden. Die Demo Licht.mp4 enthält mehrere Tonspuren.

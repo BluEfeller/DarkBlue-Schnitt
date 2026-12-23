@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/out/
+**/tools/
+*.dll
+*.pdb
+*.lib
+*.exp
+*.so
+*.zip
+*.dbcut2
+.vs/
