@@ -6,10 +6,17 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: private-windows-release
+concurrency: windows-release
 jobs:
   publish:
-    if: github.event.repository.private == true
+    # Only the owner on main can publish. Public releases always require manual dispatch.
+    if: >-
+      github.repository == 'BluEfeller/DarkBlue-Schnitt' &&
+      github.ref == 'refs/heads/main' &&
+      github.actor == github.repository_owner &&
+      github.triggering_actor == github.repository_owner &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && github.event.repository.private == true))
     runs-on: windows-latest
     timeout-minutes: 15
     steps:
