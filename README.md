@@ -1,5 +1,13 @@
 # DarkBluE Schnitt 0.7.1 · Desktop-Vorabversion
 
+## Projekt und offizielle Versionen
+
+[BluEfeller](https://github.com/BluEfeller) hat DarkBluE Schnitt gestartet und betreut das Projekt. Die offiziellen Windows-Pakete findest du unter [Releases im Originalprojekt](https://github.com/BluEfeller/DarkBlue-Schnitt/releases).
+
+Beiträge sind willkommen. Erstelle einen Fork und schlage deine Änderungen per Pull Request vor. Über die Aufnahme in das Projekt und die Freigabe offizieller Versionen entscheidet BluEfeller.
+
+Die [MIT-Lizenz](LICENSE) erlaubt eigene Versionen und die Weitergabe. Erhalte dabei den Copyright- und Lizenzhinweis in allen Kopien oder wesentlichen Teilen der Software. Bitte kennzeichne eigene Builds als inoffiziell und verlinke das Originalprojekt, damit Nutzer die Herkunft erkennen können.
+
 ## Schnelltest für 0.7.1
 
 1. Die MP4-Demo **Licht.mp4** öffnen und einen Videoclip in der Timeline auswählen. Die Demo enthält die drei Tonspuren **Puls**, **Bass** und **Signal**.
@@ -17,7 +25,7 @@ Unten rechts auf die Versionsnummer klicken. Der Änderungsverlauf ist offline v
 
 Bei einer neuen Version erscheint „Update“ neben der Versionsnummer. Ein Klick zeigt vor dem Download die Beschreibung des Releases, falls vorhanden. „Später“ schließt das Fenster. Erst „Jetzt aktualisieren“ lädt die ZIP, prüft Größe, SHA-256 und Programmversion und startet die Aktualisierung. Bei offenen Änderungen kannst du speichern oder abbrechen. Das Programm startet anschließend neu. Der Ordner tools und Projektdateien bleiben erhalten.
 
-Das Repository BluEfeller/DarkBlue-Schnitt ist privat. Für die Abfrage auf deinem Windows-PC brauchst du Leserechte sowie GitHub CLI unter „Program Files/GitHub CLI“. Einmal mit „gh auth login“ bei github.com anmelden. Die Verbindung von ChatGPT zu GitHub gilt nur für den Chat. Ohne Zugriff bleiben der Editor und der lokale Änderungsverlauf nutzbar.
+Bei öffentlichen Releases ist keine Anmeldung nötig. Für private Releases brauchst du Leserechte und die GitHub CLI unter „Program Files/GitHub CLI“. Melde dich dafür einmal mit „gh auth login“ bei github.com an. Ohne Zugriff bleiben der Editor und der lokale Änderungsverlauf nutzbar.
 
 ## Start unter Windows 11 x64
 
